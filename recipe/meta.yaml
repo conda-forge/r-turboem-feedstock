@@ -3,7 +3,7 @@
 
 package:
   name: r-turboem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e07732d781020c0ba2ec499a6227b1afec6468b198c81fb59554f8f07421a0b0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
